@@ -1,4 +1,4 @@
-module github.com/AllenDang/cimgui-go
+module github.com/Tieysson/cimgui-go
 
 go 1.24.0
 
